@@ -1,0 +1,34 @@
+[[redirects]]
+from = "/index.html"
+to = "/"
+status = 301
+
+[[redirects]]
+from = "/mods.html"
+to = "/proyectos"
+status = 301
+
+[[redirects]]
+from = "/sobre.html"
+to = "/sobre"
+status = 301
+
+[[redirects]]
+from = "/comunidad.html"
+to = "/comunidad"
+status = 301
+
+[[redirects]]
+from = "/proyectos"
+to = "/mods.html"
+status = 200
+
+[[redirects]]
+from = "/sobre"
+to = "/sobre.html"
+status = 200
+
+[[redirects]]
+from = "/comunidad"
+to = "/comunidad.html"
+status = 200

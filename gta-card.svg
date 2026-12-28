@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 460" fill="none">
+  <defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#394756"/><stop offset=".58" stop-color="#D07B58"/><stop offset="1" stop-color="#F3B471"/></linearGradient><linearGradient id="fade"><stop stop-color="#131921"/><stop offset=".7" stop-color="#131921" stop-opacity=".9"/><stop offset="1" stop-color="#131921" stop-opacity="0"/></linearGradient></defs>
+  <rect width="900" height="460" fill="url(#sky)"/><circle cx="731" cy="116" r="55" fill="#F3C27F" fill-opacity=".9"/>
+  <path d="M360 460V232h90v228zm110 0V161h122v299zm140 0V211h92v249zm113 0V119h130v341z" fill="#273440"/>
+  <g fill="#E8A66D" fill-opacity=".7"><path d="M380 251h15v13h-15zm29 0h15v13h-15zm-29 32h15v13h-15zm29 0h15v13h-15zm78-89h16v15h-16zm34 0h16v15h-16zm34 0h16v15h-16zm-68 39h16v15h-16zm34 0h16v15h-16zm34 0h16v15h-16zm-68 39h16v15h-16zm34 0h16v15h-16zm34 0h16v15h-16zM630 234h16v14h-16zm32 0h16v14h-16zm32 0h16v14h-16zm-64 37h16v14h-16zm32 0h16v14h-16zm32 0h16v14h-16zm120-165h17v15h-17zm34 0h17v15h-17z"/></g>
+  <path d="M0 405h900v55H0z" fill="#25313A"/><path d="M0 420h900" stroke="#E9B278" stroke-opacity=".55" stroke-width="3"/>
+  <path d="M0 45h390v370H0z" fill="#101820" fill-opacity=".93" stroke="#C7F36B" stroke-opacity=".4"/><path d="M0 85h390" stroke="#C7F36B" stroke-opacity=".36"/>
+  <circle cx="25" cy="65" r="5" fill="#F0A16D"/><circle cx="44" cy="65" r="5" fill="#D9F18A"/><circle cx="63" cy="65" r="5" fill="#79D9D0"/>
+  <g font-family="monospace" font-size="19"><text x="30" y="129" fill="#687984">01</text><text x="72" y="129" fill="#79D9D0">function</text><text x="164" y="129" fill="#D9F18A">enterCity</text><text x="72" y="171" fill="#A9B8B6">const map = load(</text><text x="236" y="171" fill="#F0A16D">"san_andreas"</text><text x="72" y="213" fill="#C7F36B">if</text><text x="98" y="213" fill="#A9B8B6">(nightMode)</text><text x="98" y="255" fill="#79D9D0">render</text><text x="169" y="255" fill="#C7F36B">cityLights()</text><text x="72" y="297" fill="#A9B8B6">explore(roads)</text><text x="72" y="339" fill="#F0A16D">return</text><text x="145" y="339" fill="#D9F18A">newStory;</text></g>
+  <path d="M351 45h105v370H351z" fill="url(#fade)"/>
+</svg>

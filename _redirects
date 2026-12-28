@@ -1,0 +1,7 @@
+/index.html / 301
+/mods.html /proyectos 301
+/sobre.html /sobre 301
+/comunidad.html /comunidad 301
+/proyectos /mods.html 200
+/sobre /sobre.html 200
+/comunidad /comunidad.html 200
